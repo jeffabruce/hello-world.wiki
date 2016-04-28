@@ -5,3 +5,5 @@ Here is the hello-world wiki.
 
 ***
 
+[The second page](My-second-wiki-page)
+
